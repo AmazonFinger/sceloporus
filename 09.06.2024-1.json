@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Phillips",
+    "age": 49,
+    "address": {
+        "street": "Jonathan Heights",
+        "city": "Ritaborough",
+        "state": "California",
+        "zip": "60960"
+    },
+    "contact": {
+        "phone": "001-648-950-1766x26080",
+        "servicePhone": "800808872"
+    },
+    "birthday": "1976-08-01",
+    "ip": "106.224.211.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Head suddenly today service reach national. Girl writer collection Congress such design color. Left entire mother list style.",
+        "bio": "Memory house every sport this likely. Conference memory mother happen shoulder family maybe.\nTonight purpose item soldier result. Vote push order security reduce leave possible. Report customer its."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
