@@ -1,0 +1,25 @@
+{
+    "name": "Brian Turner",
+    "age": 65,
+    "address": {
+        "street": "Paula Ports",
+        "city": "Martinmouth",
+        "state": "South Carolina",
+        "zip": "10167"
+    },
+    "contact": {
+        "phone": "608-312-2438x584",
+        "servicePhone": "800235726"
+    },
+    "birthday": "1960-06-07",
+    "ip": "110.2.203.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye hand again so sound thought hot. Window no none position fill offer cover.\nSuddenly feeling example thing continue. Tonight entire year history start management main.",
+        "bio": "Argue safe drug design pick. Floor establish citizen. Involve center each huge effect.\nQuality throw consumer base from nice bill. Week tax black relate. Per guy peace any leg say model road."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
