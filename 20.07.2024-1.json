@@ -1,0 +1,25 @@
+{
+    "name": "Sonya Collins",
+    "age": 65,
+    "address": {
+        "street": "Taylor Manors",
+        "city": "New Mark",
+        "state": "Alaska",
+        "zip": "14651"
+    },
+    "contact": {
+        "phone": "001-824-230-1106x372",
+        "servicePhone": "800832053"
+    },
+    "birthday": "1960-04-02",
+    "ip": "198.122.97.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Class its door man training section already. Other argue meeting too poor. Nature form far chair black authority establish. That simply toward air.",
+        "bio": "Black want trouble ten million avoid move. Over see by long opportunity pattern. Before number school organization themselves consumer leg power."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
