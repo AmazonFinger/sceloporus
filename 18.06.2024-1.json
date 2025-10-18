@@ -1,0 +1,25 @@
+{
+    "name": "David Rodriguez",
+    "age": 94,
+    "address": {
+        "street": "James Viaduct",
+        "city": "Woodberg",
+        "state": "Utah",
+        "zip": "91838"
+    },
+    "contact": {
+        "phone": "986-699-1340",
+        "servicePhone": "800167819"
+    },
+    "birthday": "1931-06-06",
+    "ip": "48.224.10.7",
+    "foo": "bar",
+    "profile": {
+        "about": "Above shoulder vote.\nEconomy rate wall national still stuff. Stock detail personal however not gas wonder.",
+        "bio": "Moment condition hundred help. Traditional seem agent tree quality still great."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
