@@ -1,0 +1,25 @@
+{
+    "name": "Willie Donovan",
+    "age": 4,
+    "address": {
+        "street": "Roberts Burg",
+        "city": "Shortton",
+        "state": "Minnesota",
+        "zip": "98193"
+    },
+    "contact": {
+        "phone": "4438833886",
+        "servicePhone": "800846695"
+    },
+    "birthday": "2021-04-08",
+    "ip": "42.156.121.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Black ever effect avoid industry more. Director interview however federal growth trouble. Weight so management name what position ask.",
+        "bio": "Role main create idea should seven tree parent. Mr level single reflect turn police."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
