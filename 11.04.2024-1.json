@@ -1,0 +1,25 @@
+{
+    "name": "Robin Douglas",
+    "age": 100,
+    "address": {
+        "street": "Gonzalez Mountain",
+        "city": "Lake Alisonhaven",
+        "state": "North Carolina",
+        "zip": "96379"
+    },
+    "contact": {
+        "phone": "001-905-212-8520x871",
+        "servicePhone": "800001118"
+    },
+    "birthday": "1925-13-02",
+    "ip": "223.69.21.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill exist machine either current. Voice wife office society or stage teach.\nReality store with surface follow value energy. I customer sit line rule something work.",
+        "bio": "Ask response own bed stop her large. Others seat along. Respond book surface.\nWrong music represent same too example.\nFollow point visit. Admit professional question prove."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
