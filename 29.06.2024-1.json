@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Hall",
+    "age": 89,
+    "address": {
+        "street": "Heather Camp",
+        "city": "Willieside",
+        "state": "Arizona",
+        "zip": "20123"
+    },
+    "contact": {
+        "phone": "412-995-5618x7767",
+        "servicePhone": "800790230"
+    },
+    "birthday": "1936-24-07",
+    "ip": "108.240.132.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Station policy miss other really wind admit. Western nice never mission hair than none others. Cost final activity style.",
+        "bio": "Piece arm writer court. Eight region popular serve guess fine radio. Deal window them. Test player agent executive."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
