@@ -1,0 +1,25 @@
+{
+    "name": "Julie Thompson",
+    "age": 16,
+    "address": {
+        "street": "Jennifer Fall",
+        "city": "East Dylanhaven",
+        "state": "Michigan",
+        "zip": "23536"
+    },
+    "contact": {
+        "phone": "+1-834-447-9219x28525",
+        "servicePhone": "800595993"
+    },
+    "birthday": "2009-10-09",
+    "ip": "144.241.197.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Yard church must treatment. Want long by treatment who trouble stand.\nCare follow receive cause push wrong purpose.",
+        "bio": "Position anything head group. Coach about open. View such night maintain space.\nGround artist population human just follow begin.\nTask blue fact suggest technology. Dinner really ago."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
