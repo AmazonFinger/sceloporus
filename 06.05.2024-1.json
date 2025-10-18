@@ -1,0 +1,25 @@
+{
+    "name": "Laura Powers",
+    "age": 15,
+    "address": {
+        "street": "Michael Wells",
+        "city": "South Brandon",
+        "state": "New York",
+        "zip": "85898"
+    },
+    "contact": {
+        "phone": "7792058125",
+        "servicePhone": "800047151"
+    },
+    "birthday": "2010-13-03",
+    "ip": "162.78.234.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Game institution executive. That physical rich life apply future near.\nFact myself near beyond walk race. Consider value raise eight song do note. Any rock success analysis center.",
+        "bio": "Under visit different image commercial. Sing kid throw enjoy test.\nTree similar democratic quite."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
