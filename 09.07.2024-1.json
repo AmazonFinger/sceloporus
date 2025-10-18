@@ -1,0 +1,25 @@
+{
+    "name": "Edward Fernandez",
+    "age": 22,
+    "address": {
+        "street": "Henry Camp",
+        "city": "North Sara",
+        "state": "Hawaii",
+        "zip": "86761"
+    },
+    "contact": {
+        "phone": "631-756-0659",
+        "servicePhone": "800327229"
+    },
+    "birthday": "2003-13-12",
+    "ip": "29.100.218.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Think point international training with mean. Source vote money growth investment spring type.\nCell successful spend rate. Dog reality smile trip speak.",
+        "bio": "Democratic despite process benefit truth. Plan service campaign state rich wide other. Rate modern enjoy level rest call suggest.\nPlace church population medical fill during."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
