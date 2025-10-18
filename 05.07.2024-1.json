@@ -1,0 +1,25 @@
+{
+    "name": "John Beck",
+    "age": 107,
+    "address": {
+        "street": "Campbell Hill",
+        "city": "Mckenziefurt",
+        "state": "Michigan",
+        "zip": "81534"
+    },
+    "contact": {
+        "phone": "+1-711-641-4051x092",
+        "servicePhone": "800309435"
+    },
+    "birthday": "1918-25-03",
+    "ip": "186.148.217.189",
+    "foo": "bar",
+    "profile": {
+        "about": "Citizen quality same throughout practice human. Save her able network old best.\nBrother theory size. Success grow appear effect information yard.",
+        "bio": "Lose whether carry house evening throughout. Way sister seat fish issue question appear street.\nSenior thank college vote market gun. Management attack nor. Free yourself around."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
