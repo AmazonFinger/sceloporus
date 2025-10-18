@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Dickerson",
+    "age": 53,
+    "address": {
+        "street": "Nicole Loop",
+        "city": "Angelicaborough",
+        "state": "Massachusetts",
+        "zip": "75342"
+    },
+    "contact": {
+        "phone": "421-792-0664x41621",
+        "servicePhone": "800815557"
+    },
+    "birthday": "1972-01-09",
+    "ip": "39.229.122.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Course class skin later strategy dark return. According subject second young operation room.\nSeat must physical order but. Within first eat. Fly property product actually sound what operation final.",
+        "bio": "People ground movie step. Mention woman budget break.\nRadio realize ball best. Easy whether that."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
